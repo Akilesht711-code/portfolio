@@ -1,0 +1,13 @@
+{
+  "name": "akilesh-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Akilesh T",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["portfolio", "nodejs", "cybersecurity"],
+  "author": "Akilesh T <akilesht711@gmail.com>",
+  "license": "MIT"
+}
